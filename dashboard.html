@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | HealthyGrow</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= SIDEBAR ================= -->
+
+<div class="sidebar">
+
+    <div class="logo">
+        <i class="fa-solid fa-heart-pulse"></i>
+        <h2>HealthyGrow</h2>
+    </div>
+
+    <ul>
+
+        <li><a href="dashboard.html"><i class="fa-solid fa-house"></i> Dashboard</a></li>
+
+        <li><a href="age-group.html"><i class="fa-solid fa-child"></i> Age Groups</a></li>
+
+        <li><a href="exercise.html"><i class="fa-solid fa-dumbbell"></i> Exercise</a></li>
+
+        <li><a href="yoga.html"><i class="fa-solid fa-person-praying"></i> Yoga</a></li>
+
+        <li><a href="performance.html"><i class="fa-solid fa-chart-line"></i> Performance</a></li>
+
+        <li><a href="bmi.html"><i class="fa-solid fa-weight-scale"></i> BMI</a></li>
+
+        <li><a href="tips.html"><i class="fa-solid fa-lightbulb"></i> Health Tips</a></li>
+
+        <li><a href="contact.html"><i class="fa-solid fa-phone"></i> Contact</a></li>
+
+        <li><a href="#" onclick="logout()"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+    </ul>
+
+</div>
+
+<!-- ================= MAIN ================= -->
+
+<div class="main">
+
+<!-- Top Bar -->
+
+<div class="topbar">
+
+<h1>Welcome <span id="userName">Guest</span> 👋</h1>
+<div class="profile">
+
+<i class="fa-solid fa-user-circle"></i>
+
+</div>
+
+</div>
+
+<!-- Child Information -->
+
+<section class="child-card">
+
+<h2>Child Profile</h2>
+
+<div class="child-info">
+
+<div>
+
+<h3>Name</h3>
+
+<p id="childName">Guest</p>
+
+</div>
+
+<div>
+
+<h3>Age</h3>
+
+<p>8 Years</p>
+
+</div>
+
+<div>
+
+<h3>Height</h3>
+
+<p>125 cm</p>
+
+</div>
+
+<div>
+
+<h3>Weight</h3>
+
+<p>28 kg</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Statistics -->
+
+<section class="stats">
+
+<div class="card">
+
+<i class="fa-solid fa-person-running"></i>
+
+<h2>45 min</h2>
+
+<p>Today's Exercise</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-fire"></i>
+
+<h2>220 kcal</h2>
+
+<p>Calories Burned</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-bed"></i>
+
+<h2>9 Hours</h2>
+
+<p>Sleep</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-glass-water"></i>
+
+<h2>1.8 L</h2>
+
+<p>Water Intake</p>
+
+</div>
+
+</section>
+
+<!-- Quick Actions -->
+
+<section>
+
+<h2>Quick Access</h2>
+
+<div class="quick-links">
+
+<a href="exercise.html">
+
+<div class="quick-card">
+
+<i class="fa-solid fa-dumbbell"></i>
+
+<h3>Exercises</h3>
+
+<p>Daily activity plan</p>
+
+</div>
+
+</a>
+
+<a href="yoga.html">
+
+<div class="quick-card">
+
+<i class="fa-solid fa-person-praying"></i>
+
+<h3>Yoga</h3>
+
+<p>Yoga poses & videos</p>
+
+</div>
+
+</a>
+
+<a href="performance.html">
+
+<div class="quick-card">
+
+<i class="fa-solid fa-chart-line"></i>
+
+<h3>Performance</h3>
+
+<p>Track daily progress</p>
+
+</div>
+
+</a>
+
+<a href="bmi.html">
+
+<div class="quick-card">
+
+<i class="fa-solid fa-weight-scale"></i>
+
+<h3>BMI Calculator</h3>
+
+<p>Calculate BMI</p>
+
+</div>
+
+</a>
+
+</div>
+
+</section>
+
+<!-- Weekly Progress -->
+
+<section class="progress">
+
+<h2>Weekly Progress</h2>
+
+<div class="progress-bar">
+
+<div class="progress-fill" style="width:80%;">
+
+80%
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Health Goals -->
+
+<section class="goals">
+
+<h2>Today's Goals</h2>
+
+<ul>
+
+<li>✅ Exercise for 60 Minutes</li>
+
+<li>🧘 Practice Yoga for 20 Minutes</li>
+
+<li>💧 Drink 2 Litres of Water</li>
+
+<li>🥗 Eat Healthy Meals</li>
+
+<li>😴 Sleep for 9-10 Hours</li>
+
+</ul>
+
+</section>
+
+<!-- Achievement -->
+
+<section class="achievement">
+
+<h2>Achievements</h2>
+
+<div class="badges">
+
+<div class="badge">
+
+🏅
+
+<p>7 Day Streak</p>
+
+</div>
+
+<div class="badge">
+
+🏃
+
+<p>Exercise Star</p>
+
+</div>
+
+<div class="badge">
+
+🧘
+
+<p>Yoga Champion</p>
+
+</div>
+
+<div class="badge">
+
+💧
+
+<p>Hydration Hero</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Reminder -->
+
+<section class="reminder">
+
+<h2>Health Reminder</h2>
+
+<p>
+
+Remember to complete today's exercise, drink enough water,
+and maintain a balanced diet for healthy growth.
+
+</p>
+
+</section>
+
+</div>
+
+<script src="dashboard.js"></script>
+
+</body>
+</html>

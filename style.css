@@ -1,0 +1,348 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4fbff;
+    color:#333;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    background:#0B7A75;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.logo{
+    color:#fff;
+    font-size:30px;
+    font-weight:700;
+}
+
+.logo i{
+    margin-right:10px;
+}
+
+.navbar ul{
+    display:flex;
+    list-style:none;
+}
+
+.navbar ul li{
+    margin-left:30px;
+}
+
+.navbar ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:17px;
+    transition:.3s;
+}
+
+.navbar ul li a:hover{
+    color:#FFD93D;
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px 8%;
+    background:linear-gradient(135deg,#0B7A75,#18b68d);
+    color:white;
+}
+
+.hero-content{
+    width:50%;
+}
+
+.hero-content h1{
+    font-size:52px;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.hero-content a{
+    display:inline-block;
+    padding:14px 35px;
+    background:white;
+    color:#0B7A75;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.hero-content a:hover{
+    background:#FFD93D;
+}
+
+.hero-image{
+    width:45%;
+}
+
+.hero-image img{
+    width:100%;
+}
+
+/* ===========================
+   ABOUT
+=========================== */
+
+.about{
+    width:90%;
+    margin:70px auto;
+    text-align:center;
+}
+
+.about h2{
+    color:#0B7A75;
+    margin-bottom:20px;
+    font-size:38px;
+}
+
+.about p{
+    max-width:900px;
+    margin:auto;
+    line-height:1.8;
+    font-size:17px;
+}
+
+/* ===========================
+   FEATURES
+=========================== */
+
+.features{
+    width:90%;
+    margin:70px auto;
+}
+
+.features h2{
+    text-align:center;
+    color:#0B7A75;
+    margin-bottom:40px;
+}
+
+.feature-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.feature-card{
+    background:white;
+    padding:30px;
+    text-align:center;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.feature-card:hover{
+    transform:translateY(-10px);
+}
+
+.feature-card i{
+    font-size:50px;
+    color:#0B7A75;
+    margin-bottom:20px;
+}
+
+.feature-card h3{
+    color:#0B7A75;
+    margin-bottom:15px;
+}
+
+/* ===========================
+   AGE GROUP
+=========================== */
+
+.age-group{
+    width:90%;
+    margin:70px auto;
+}
+
+.age-group h2{
+    text-align:center;
+    color:#0B7A75;
+    margin-bottom:40px;
+}
+
+.age-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.age-card{
+    background:white;
+    text-align:center;
+    padding:25px;
+    border-radius:18px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.age-card:hover{
+    transform:translateY(-8px);
+}
+
+.age-card i{
+    font-size:45px;
+    color:#0B7A75;
+    margin-bottom:15px;
+}
+
+.age-card h3{
+    color:#0B7A75;
+    margin-bottom:10px;
+}
+
+/* ===========================
+   CTA
+=========================== */
+
+.cta{
+    background:#0B7A75;
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+}
+
+.cta h2{
+    font-size:38px;
+    margin-bottom:20px;
+}
+
+.cta p{
+    margin-bottom:30px;
+    font-size:18px;
+}
+
+.cta a{
+    display:inline-block;
+    padding:14px 35px;
+    background:white;
+    color:#0B7A75;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.cta a:hover{
+    background:#FFD93D;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+    background:#063d3b;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+footer p{
+    margin-top:10px;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:992px){
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero-content,
+.hero-image{
+    width:100%;
+}
+
+.hero-image{
+    margin-top:40px;
+}
+
+}
+
+@media(max-width:768px){
+
+.navbar{
+    flex-direction:column;
+}
+
+.navbar ul{
+    flex-direction:column;
+    margin-top:20px;
+}
+
+.navbar ul li{
+    margin:10px 0;
+}
+
+.hero-content h1{
+    font-size:38px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+.feature-container,
+.age-container{
+    grid-template-columns:1fr;
+}
+
+.cta h2{
+    font-size:30px;
+}
+
+}
+
+@media(max-width:480px){
+
+.hero-content h1{
+    font-size:30px;
+}
+
+.about h2,
+.features h2,
+.age-group h2,
+.cta h2{
+    font-size:28px;
+}
+
+.about p{
+    font-size:15px;
+}
+
+}

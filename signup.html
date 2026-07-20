@@ -1,0 +1,405 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account | HealthyGrow</title>
+
+    <link rel="stylesheet" href="signup.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Left Side -->
+
+    <div class="left-panel">
+
+        <div class="logo">
+            <i class="fa-solid fa-heart-pulse"></i>
+            <h2>HealthyGrow</h2>
+        </div>
+
+        <h1>Create Your Account</h1>
+
+        <p>
+            Join HealthyGrow and start tracking your child's health,
+            exercise routine, yoga activities, BMI, and overall wellness.
+        </p>
+
+        <a href="index.html" class="home-btn">
+            <i class="fa-solid fa-house"></i>
+            Back to Home
+        </a>
+
+    </div>
+
+    <!-- Right Side -->
+
+    <div class="right-panel">
+
+        <div class="signup-box">
+
+            <h2>Parent Registration</h2>
+
+            <p>Create your free account</p>
+
+            <form action="dashboard.html">
+
+                <!-- Parent Name -->
+
+                <div class="input-box">
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text"
+                        placeholder="Parent Full Name"
+                        required>
+                </div>
+
+                <!-- Email -->
+
+                <div class="input-box">
+                    <i class="fa-solid fa-envelope"></i>
+                    <input type="email"
+                        placeholder="Email Address"
+                        required>
+                </div>
+
+                <!-- Phone -->
+
+                <div class="input-box">
+                    <i class="fa-solid fa-phone"></i>
+                    <input type="tel"
+                        placeholder="Mobile Number"
+                        required>
+                </div>
+
+                <!-- Child Name -->
+
+                <div class="input-box">
+                    <i class="fa-solid fa-child"></i>
+                    <input type="text"
+                        placeholder="Child Name"
+                        required>
+                </div>
+
+                <!-- Child Age -->
+
+                <div class="input-box">
+                    <i class="fa-solid fa-cake-candles"></i>
+
+                    <select required>
+
+                        <option value="">Select Child Age</option>
+
+                        <option>0 - 2 Years</option>
+
+                        <option>3 - 5 Years</option>
+
+                        <option>6 - 10 Years</option>
+
+                        <option>11 - 15 Years</option>
+
+                        <option>16 - 18 Years</option>
+
+                    </select>
+
+                </div>
+
+                <!-- Password -->
+
+                <div class="input-box">
+                    <i class="fa-solid fa-lock"></i>
+                    <input type="password"
+                        placeholder="Create Password"
+                        required>
+                </div>
+
+                <!-- Confirm Password -->
+
+                <div class="input-box">
+                    <i class="fa-solid fa-lock"></i>
+                    <input type="password"
+                        placeholder="Confirm Password"
+                        required>
+                </div>
+
+                <!-- Terms -->
+
+                <div class="terms">
+
+                    <label>
+
+                        <input type="checkbox" required>
+
+                        I agree to the Terms & Conditions
+
+                    </label>
+
+                </div>
+
+                <!-- Register Button -->
+
+                <button type="submit">
+
+                    Create Account
+
+                </button>
+
+            </form>
+
+            <div class="divider">
+
+                OR
+
+            </div>
+
+            <!-- Social Icons -->
+
+            <div class="social-login">
+
+                <a href="#">
+                    <i class="fab fa-google"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fab fa-facebook"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+
+            </div>
+
+            <div class="login-link">
+
+                Already have an account?
+
+                <a href="login.html">
+
+                    Login
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account | HealthyGrow</title>
+
+    <link rel="stylesheet" href="signup.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Left Side -->
+
+    <div class="left-panel">
+
+        <div class="logo">
+            <i class="fa-solid fa-heart-pulse"></i>
+            <h2>HealthyGrow</h2>
+        </div>
+
+        <h1>Create Your Account</h1>
+
+        <p>
+            Join HealthyGrow and start tracking your child's health,
+            exercise routine, yoga activities, BMI, and overall wellness.
+        </p>
+
+        <a href="index.html" class="home-btn">
+            <i class="fa-solid fa-house"></i>
+            Back to Home
+        </a>
+
+    </div>
+
+    <!-- Right Side -->
+
+    <div class="right-panel">
+
+        <div class="signup-box">
+
+            <h2>Parent Registration</h2>
+
+            <p>Create your free account</p>
+
+            <!-- IMPORTANT -->
+            <form id="signupForm">
+
+                <!-- Parent Name -->
+                <div class="input-box">
+                    <i class="fa-solid fa-user"></i>
+                    <input
+                        type="text"
+                        id="fullName"
+                        placeholder="Parent Full Name"
+                        required>
+                </div>
+
+                <!-- Email -->
+                <div class="input-box">
+                    <i class="fa-solid fa-envelope"></i>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Email Address"
+                        required>
+                </div>
+
+                <!-- Phone -->
+                <div class="input-box">
+                    <i class="fa-solid fa-phone"></i>
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="Mobile Number"
+                        required>
+                </div>
+
+                <!-- Child Name -->
+                <div class="input-box">
+                    <i class="fa-solid fa-child"></i>
+                    <input
+                        type="text"
+                        id="childName"
+                        placeholder="Child Name"
+                        required>
+                </div>
+
+                <!-- Child Age -->
+                <div class="input-box">
+                    <i class="fa-solid fa-cake-candles"></i>
+
+                    <select id="childAge" required>
+
+                        <option value="">Select Child Age</option>
+                        <option>0 - 2 Years</option>
+                        <option>3 - 5 Years</option>
+                        <option>6 - 10 Years</option>
+                        <option>11 - 15 Years</option>
+                        <option>16 - 18 Years</option>
+
+                    </select>
+
+                </div>
+
+                <!-- Password -->
+                <div class="input-box">
+                    <i class="fa-solid fa-lock"></i>
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Create Password"
+                        required>
+                </div>
+
+                <!-- Confirm Password -->
+                <div class="input-box">
+                    <i class="fa-solid fa-lock"></i>
+                    <input
+                        type="password"
+                        id="confirmPassword"
+                        placeholder="Confirm Password"
+                        required>
+                </div>
+
+                <!-- Terms -->
+                <div class="terms">
+
+                    <label>
+
+                        <input
+                            type="checkbox"
+                            id="terms"
+                            required>
+
+                        I agree to the Terms & Conditions
+
+                    </label>
+
+                </div>
+
+                <button type="submit">
+                    Create Account
+                </button>
+
+            </form>
+                        <div class="divider">
+
+                OR
+
+            </div>
+
+            <!-- Social Login -->
+
+            <div class="social-login">
+
+                <a href="#">
+                    <i class="fab fa-google"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+
+            </div>
+
+            <!-- Login Link -->
+
+            <div class="login-link">
+
+                Already have an account?
+
+                <a href="login.html">
+
+                    Login
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Signup JavaScript -->
+<script src="signup.js"></script>
+
+</body>
+
+</html>

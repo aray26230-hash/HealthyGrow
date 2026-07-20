@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Exercise | HealthyGrow</title>
+
+    <link rel="stylesheet" href="exercise.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar">
+
+    <div class="logo">
+        <i class="fa-solid fa-heart-pulse"></i>
+        HealthyGrow
+    </div>
+
+    <ul>
+
+        <li><a href="index.html">Home</a></li>
+
+        <li><a href="dashboard.html">Dashboard</a></li>
+
+        <li><a href="age-group.html">Age Group</a></li>
+
+        <li><a href="exercise.html">Exercise</a></li>
+
+        <li><a href="yoga.html">Yoga</a></li>
+
+        <li><a href="bmi.html">BMI</a></li>
+
+        <li><a href="contact.html">Contact</a></li>
+
+    </ul>
+
+</nav>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+    <h1>Exercise for Healthy Kids</h1>
+
+    <p>
+        Regular physical activity improves strength,
+        flexibility, confidence and overall health.
+        Choose an exercise below and begin today's workout.
+    </p>
+
+</section>
+
+<!-- ================= EXERCISE CARDS ================= -->
+
+<section class="exercise-section">
+
+<h2>Popular Exercises</h2>
+
+<div class="exercise-container">
+
+<!-- Running -->
+
+<div class="exercise-card">
+
+<img src="images/running.jpg" alt="Running">
+
+<div class="exercise-content">
+
+<h3>Running</h3>
+
+<p>
+Running improves heart health, builds stamina,
+and keeps children active every day.
+</p>
+
+<div class="details">
+
+<span>⏱ 30 Minutes</span>
+
+<span>🔥 200 Calories</span>
+
+</div>
+
+<button onclick="startExercise('Running',30)">
+Start Exercise
+</button>
+
+</div>
+
+</div>
+
+<!-- Cycling -->
+
+<div class="exercise-card">
+
+<img src="images/cycling.jpg" alt="Cycling">
+
+<div class="exercise-content">
+
+<h3>Cycling</h3>
+
+<p>
+Cycling strengthens muscles,
+improves balance and increases endurance.
+</p>
+
+<div class="details">
+
+<span>⏱ 20 Minutes</span>
+
+<span>🔥 150 Calories</span>
+
+</div>
+
+<button onclick="startExercise('Cycling',20)">
+Start Exercise
+</button>
+
+</div>
+
+</div>
+
+<!-- Jump Rope -->
+
+<div class="exercise-card">
+
+<img src="images/jump-rope.jpg" alt="Jump Rope">
+
+<div class="exercise-content">
+
+<h3>Jump Rope</h3>
+
+<p>
+Jump rope improves coordination,
+agility and cardiovascular fitness.
+</p>
+
+<div class="details">
+
+<span>⏱ 15 Minutes</span>
+
+<span>🔥 180 Calories</span>
+
+</div>
+
+<button onclick="startExercise('Jump Rope',15)">
+Start Exercise
+</button>
+
+</div>
+
+</div>
+
+<!-- Stretching -->
+
+<div class="exercise-card">
+
+<img src="images/stretching.jpg" alt="Stretching">
+
+<div class="exercise-content">
+
+<h3>Stretching</h3>
+
+<p>
+Stretching improves flexibility,
+reduces stiffness and prevents injuries.
+</p>
+
+<div class="details">
+
+<span>⏱ 10 Minutes</span>
+
+<span>🔥 60 Calories</span>
+
+</div>
+
+<button onclick="startExercise('Stretching',10)">
+Start Exercise
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= DAILY ROUTINE ================= -->
+
+<section class="routine">
+
+<h2>Daily Exercise Routine</h2>
+
+<table>
+
+<tr>
+
+<th>Exercise</th>
+
+<th>Duration</th>
+
+<th>Benefit</th>
+
+</tr>
+
+<tr>
+
+<td>Running</td>
+
+<td>30 Minutes</td>
+
+<td>Heart Health</td>
+
+</tr>
+
+<tr>
+
+<td>Cycling</td>
+
+<td>20 Minutes</td>
+
+<td>Leg Strength</td>
+
+</tr>
+
+<tr>
+
+<td>Jump Rope</td>
+
+<td>15 Minutes</td>
+
+<td>Coordination</td>
+
+</tr>
+
+<tr>
+
+<td>Stretching</td>
+
+<td>10 Minutes</td>
+
+<td>Flexibility</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<!-- ================= PROGRESS ================= -->
+
+<section class="progress">
+
+<h2 style="text-align:center;color:#0B7A75;margin-bottom:30px;">
+Today's Progress
+</h2>
+
+<div style="text-align:center;font-size:20px;">
+
+<p>
+
+Completed Exercises :
+
+<strong id="completedExercises">0</strong>
+
+</p>
+
+<br>
+
+<p>
+
+Total Exercise Time :
+
+<strong id="totalMinutes">0 Minutes</strong>
+
+</p>
+
+<br>
+
+<h3 id="exerciseQuote"></h3>
+
+<br>
+
+<button onclick="resetProgress()">
+
+Reset Progress
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<h2>HealthyGrow</h2>
+
+<p>
+Helping children stay healthy,
+active and happy every day.
+</p>
+
+<p>
+
+© 2026 HealthyGrow. All Rights Reserved.
+
+</p>
+
+</footer>
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script src="js/exercise.js"></script>
+
+</body>
+
+</html>

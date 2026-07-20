@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI Calculator | HealthyGrow</title>
+
+    <link rel="stylesheet" href="bmi.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+                <i class="fa-solid fa-heart-pulse"></i>
+                HealthyGrow
+            </div>
+
+            <ul>
+
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="exercise.html">Exercise</a></li>
+                <li><a href="yoga.html">Yoga</a></li>
+                <li><a href="performance.html">Performance</a></li>
+                <li><a href="tips.html">Health Tips</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- Hero -->
+
+    <section class="hero">
+
+        <h1>Child BMI Calculator</h1>
+
+        <p>
+
+            Calculate your child's Body Mass Index (BMI) using height and weight.
+
+        </p>
+
+    </section>
+
+    <!-- BMI Form -->
+
+    <section class="calculator">
+
+        <div class="calculator-box">
+
+            <h2>BMI Calculator</h2>
+
+            <form>
+
+                <div class="input-box">
+
+                    <label>Child Name</label>
+
+                    <input type="text"
+                        placeholder="Enter Child Name">
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Age</label>
+
+                    <input type="number"
+                        placeholder="Enter Age">
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Height (cm)</label>
+
+                    <input type="number"
+                        id="height"
+                        placeholder="Example: 120">
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Weight (kg)</label>
+
+                    <input type="number"
+                        id="weight"
+                        placeholder="Example: 25">
+
+                </div>
+
+                <button type="button" onclick="calculateBMI()">
+
+                    Calculate BMI
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- Result -->
+
+    <section class="result">
+
+        <div class="result-box">
+
+            <h2>Your Result</h2>
+
+            <h1 id="bmiValue">--</h1>
+
+            <h3 id="status">Waiting for Calculation</h3>
+
+            <p id="message">
+
+                Enter height and weight to calculate BMI.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- BMI Categories -->
+
+    <section class="table-section">
+
+        <h2>BMI Categories</h2>
+
+        <table>
+
+            <tr>
+                <th>BMI Range</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>Below 18.5</td>
+                <td>Underweight</td>
+            </tr>
+
+            <tr>
+                <td>18.5 - 24.9</td>
+                <td>Healthy</td>
+            </tr>
+
+            <tr>
+                <td>25 - 29.9</td>
+                <td>Overweight</td>
+            </tr>
+
+            <tr>
+                <td>30+</td>
+                <td>Obese</td>
+            </tr>
+
+        </table>
+
+    </section>
+
+    <!-- Health Tips -->
+
+    <section class="tips">
+
+        <h2>Healthy Lifestyle Tips</h2>
+
+        <div class="tips-container">
+
+            <div class="tip-card">
+
+                <i class="fa-solid fa-person-running"></i>
+
+                <h3>Exercise Daily</h3>
+
+                <p>
+
+                    Encourage at least 60 minutes of physical activity.
+
+                </p>
+
+            </div>
+
+            <div class="tip-card">
+
+                <i class="fa-solid fa-apple-whole"></i>
+
+                <h3>Healthy Food</h3>
+
+                <p>
+
+                    Eat fruits, vegetables and protein-rich meals.
+
+                </p>
+
+            </div>
+
+            <div class="tip-card">
+
+                <i class="fa-solid fa-bed"></i>
+
+                <h3>Good Sleep</h3>
+
+                <p>
+
+                    Ensure your child gets enough sleep every night.
+
+                </p>
+
+            </div>
+
+            <div class="tip-card">
+
+                <i class="fa-solid fa-glass-water"></i>
+
+                <h3>Drink Water</h3>
+
+                <p>
+
+                    Keep children hydrated throughout the day.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+
+            © 2026 HealthyGrow | Healthy Children, Happy Future
+
+        </p>
+
+    </footer>
+
+    <!-- JavaScript -->
+
+    <script>
+
+        function calculateBMI() {
+
+            let height = document.getElementById("height").value;
+
+            let weight = document.getElementById("weight").value;
+
+            if(height == "" || weight == ""){
+
+                alert("Please enter Height and Weight");
+
+                return;
+
+            }
+
+            height = height / 100;
+
+            let bmi = weight / (height * height);
+
+            bmi = bmi.toFixed(1);
+
+            document.getElementById("bmiValue").innerHTML = bmi;
+
+            let status = "";
+            let message = "";
+
+            if(bmi < 18.5){
+
+                status = "Underweight";
+                message = "Your child may need improved nutrition and regular physical activity.";
+
+            }
+
+            else if(bmi < 25){
+
+                status = "Healthy Weight";
+                message = "Great! Continue balanced nutrition and daily exercise.";
+
+            }
+
+            else if(bmi < 30){
+
+                status = "Overweight";
+                message = "Increase physical activity and consult a healthcare professional if needed.";
+
+            }
+
+            else{
+
+                status = "Obese";
+                message = "Please consult a pediatrician or healthcare professional for guidance.";
+
+            }
+
+            document.getElementById("status").innerHTML = status;
+
+            document.getElementById("message").innerHTML = message;
+
+        }
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,356 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4fbff;
+    color:#333;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    background:#0B7A75;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.logo{
+    color:#fff;
+    font-size:28px;
+    font-weight:700;
+}
+
+.logo i{
+    margin-right:10px;
+}
+
+.navbar ul{
+    display:flex;
+    list-style:none;
+}
+
+.navbar ul li{
+    margin-left:30px;
+}
+
+.navbar ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:17px;
+    transition:.3s;
+}
+
+.navbar ul li a:hover{
+    color:#FFD93D;
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero{
+    background:linear-gradient(135deg,#0B7A75,#18b68d);
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h1{
+    font-size:45px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:18px;
+    max-width:800px;
+    margin:auto;
+    line-height:1.7;
+}
+
+/* ===========================
+   OVERVIEW CARDS
+=========================== */
+
+.overview{
+    width:90%;
+    margin:70px auto;
+}
+
+.overview h2{
+    text-align:center;
+    color:#0B7A75;
+    margin-bottom:40px;
+}
+
+.card-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:18px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card i{
+    font-size:45px;
+    color:#0B7A75;
+    margin-bottom:15px;
+}
+
+.card h3{
+    margin-bottom:10px;
+    color:#0B7A75;
+}
+
+.card p{
+    font-size:17px;
+    font-weight:600;
+}
+
+/* ===========================
+   PROGRESS SECTION
+=========================== */
+
+.progress-section{
+    width:90%;
+    margin:70px auto;
+}
+
+.progress-section h2{
+    text-align:center;
+    color:#0B7A75;
+    margin-bottom:40px;
+}
+
+.progress-box{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.progress-item{
+    margin-bottom:25px;
+}
+
+.progress-item h3{
+    margin-bottom:10px;
+}
+
+.progress{
+    width:100%;
+    height:25px;
+    background:#ddd;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.progress span{
+    display:block;
+    height:100%;
+    background:#0B7A75;
+    color:white;
+    text-align:center;
+    line-height:25px;
+    font-size:14px;
+    font-weight:600;
+}
+
+/* ===========================
+   WEEKLY REPORT
+=========================== */
+
+.report{
+    width:90%;
+    margin:70px auto;
+}
+
+.report h2{
+    text-align:center;
+    color:#0B7A75;
+    margin-bottom:35px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+th{
+    background:#0B7A75;
+    color:white;
+    padding:16px;
+}
+
+td{
+    padding:16px;
+    text-align:center;
+    border-bottom:1px solid #ddd;
+}
+
+tr:hover{
+    background:#f8f8f8;
+}
+
+/* ===========================
+   HEALTH SCORE
+=========================== */
+
+.health-score{
+    width:90%;
+    margin:70px auto;
+}
+
+.health-score h2{
+    text-align:center;
+    color:#0B7A75;
+    margin-bottom:30px;
+}
+
+.score-card{
+    width:320px;
+    margin:auto;
+    background:white;
+    text-align:center;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.score-card h1{
+    font-size:60px;
+    color:#0B7A75;
+}
+
+.score-card p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+/* ===========================
+   ACHIEVEMENTS
+=========================== */
+
+.achievements{
+    width:90%;
+    margin:70px auto;
+}
+
+.achievements h2{
+    text-align:center;
+    color:#0B7A75;
+    margin-bottom:40px;
+}
+
+.badges{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.badge{
+    background:white;
+    padding:30px;
+    border-radius:18px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.badge:hover{
+    transform:translateY(-8px);
+}
+
+.badge i{
+    font-size:45px;
+    color:#FFD93D;
+    margin-bottom:15px;
+}
+
+.badge h3{
+    color:#0B7A75;
+    margin-bottom:10px;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+    background:#0B7A75;
+    color:white;
+    text-align:center;
+    padding:30px;
+    margin-top:50px;
+}
+
+footer p{
+    margin-top:10px;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+.navbar{
+    flex-direction:column;
+}
+
+.navbar ul{
+    flex-direction:column;
+    margin-top:20px;
+}
+
+.navbar ul li{
+    margin:10px 0;
+}
+
+.hero h1{
+    font-size:34px;
+}
+
+.card-container{
+    grid-template-columns:1fr;
+}
+
+.badges{
+    grid-template-columns:1fr;
+}
+
+.score-card{
+    width:100%;
+}
+
+table{
+    display:block;
+    overflow-x:auto;
+}
+
+}

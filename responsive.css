@@ -1,0 +1,214 @@
+/* ===========================
+   TABLETS (992px)
+=========================== */
+
+@media screen and (max-width:992px){
+
+.navbar{
+    padding:15px 5%;
+}
+
+.hero h1{
+    font-size:38px;
+}
+
+.hero p{
+    font-size:17px;
+}
+
+.contact-container,
+.exercise-container,
+.card-container,
+.badges,
+.stats,
+.child-info,
+.tips-container,
+.benefit-container,
+.age-container{
+    grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+/* ===========================
+   MOBILE DEVICES (768px)
+=========================== */
+
+@media screen and (max-width:768px){
+
+/* Navbar */
+
+.navbar{
+    flex-direction:column;
+    padding:20px;
+}
+
+.navbar ul{
+    flex-direction:column;
+    width:100%;
+    text-align:center;
+    margin-top:15px;
+}
+
+.navbar ul li{
+    margin:12px 0;
+}
+
+/* Hero */
+
+.hero{
+    padding:60px 20px;
+}
+
+.hero h1{
+    font-size:32px;
+}
+
+.hero p{
+    font-size:16px;
+}
+
+/* All Grid Layouts */
+
+.contact-container,
+.exercise-container,
+.card-container,
+.badges,
+.stats,
+.child-info,
+.quick-links,
+.tips-container,
+.benefit-container,
+.age-container{
+    grid-template-columns:1fr;
+}
+
+/* Forms */
+
+.login-box,
+.signup-box,
+.calculator-box,
+.result-box,
+.score-card{
+    width:100%;
+}
+
+/* Dashboard */
+
+.sidebar{
+    width:100%;
+    position:relative;
+    min-height:auto;
+}
+
+.main{
+    margin-left:0;
+    width:100%;
+    padding:20px;
+}
+
+/* Tables */
+
+table{
+    display:block;
+    overflow-x:auto;
+    white-space:nowrap;
+}
+
+/* Buttons */
+
+button,
+.btn,
+.login-btn{
+    width:100%;
+}
+
+/* Images */
+
+img{
+    max-width:100%;
+    height:auto;
+}
+
+}
+
+/* ===========================
+   SMALL PHONES (576px)
+=========================== */
+
+@media screen and (max-width:576px){
+
+.logo{
+    font-size:24px;
+}
+
+.hero h1{
+    font-size:28px;
+}
+
+.hero p{
+    font-size:15px;
+}
+
+.card,
+.exercise-card,
+.tip-card,
+.badge,
+.child-card,
+.contact-info,
+.contact-form,
+.progress-box,
+.score-card{
+    padding:20px;
+}
+
+h2{
+    font-size:24px;
+}
+
+h3{
+    font-size:20px;
+}
+
+p{
+    font-size:15px;
+}
+
+.icons{
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.social-login{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+}
+
+/* ===========================
+   VERY SMALL DEVICES (400px)
+=========================== */
+
+@media screen and (max-width:400px){
+
+.hero h1{
+    font-size:24px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+.navbar ul li a{
+    font-size:15px;
+}
+
+button,
+.btn,
+.login-btn{
+    font-size:15px;
+    padding:12px;
+}
+
+}
